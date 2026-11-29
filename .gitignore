@@ -1,0 +1,6 @@
+
+# Security & local files
+.env
+*.env
+.DS_Store
+.agents/
