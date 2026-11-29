@@ -1,8 +1,8 @@
-# likhsout.github.io
+# likhsisout.github.io
 
 Personal portfolio for **Raisul Islam Likhon** — hand-built, single-file, no build step.
 
-**Live:** https://likhsout.github.io/
+**Live:** https://likhsisout.github.io/
 
 ## What this is
 
@@ -15,7 +15,7 @@ and it works.
   selected work (flagship case study + filterable grid), process, contact.
 - **Console easter egg** — open DevTools and type `help` (or run `neofetch`).
 - **Contact form** — posts to `formsubmit.co`; the first submission triggers a
-  one-time activation email to `raisulislamlikhon12@gmail.com`.
+  one-time activation email to `raisulislamlikhon21@gmail.com`.
 
 ## Editing it
 
