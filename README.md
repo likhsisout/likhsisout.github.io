@@ -2,7 +2,7 @@
 
 Personal portfolio for **Raisul Islam Likhon** — hand-built, single-file, no build step.
 
-**Live:** https://likhsisout.github.io/portfolio/
+**Live:** https://likhsisout.github.io/
 
 ## What this is
 
